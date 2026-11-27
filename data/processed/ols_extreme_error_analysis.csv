@@ -1,0 +1,7 @@
+Measure,Value
+Top 1% squared-error contribution,18.681045990360552
+Top 5% squared-error contribution,46.6960201784078
+Official test RMSE,4.010682286936559
+RMSE excluding top 1% absolute errors,3.635532201495465
+Number of residuals beyond 3 SD,22.0
+Maximum absolute residual,23.180004916198662
