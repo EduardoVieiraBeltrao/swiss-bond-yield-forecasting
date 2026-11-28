@@ -44,6 +44,7 @@ The project implements and compares the following forecasting models:
 2. **Ridge Regression:** Linear regression with L2 regularization.
 3. **Lasso Regression:** Linear regression with L1 regularization and variable selection.
 4. **Random Forest:** Nonlinear ensemble learning method.
+5. **Elastic Net:** Linear regression combining L1 and L2 regularization.
 
 Model performance is evaluated using:
 
