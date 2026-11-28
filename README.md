@@ -1,7 +1,7 @@
 # Forecasting Swiss Government Bond Yield Changes: The Role of International Financial Markets and Machine Learning
 Advanced Data Analysis — HEC Lausanne, Autumn 2026
 
-1. Project Overview
+#1. Project Overview
 
 This project investigates the predictability of daily changes in Swiss 10-year government bond yields using econometric and machine learning methods. It examines whether domestic and international financial market indicators contain useful information for forecasting movements in Swiss sovereign bond yields.
 
