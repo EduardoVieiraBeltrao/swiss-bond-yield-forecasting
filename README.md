@@ -1,15 +1,16 @@
 # Forecasting Swiss Government Bond Yield Changes: The Role of International Financial Markets and Machine Learning
-Advanced Data Analysis — HEC Lausanne, Autumn 2026
 
-# 1. Project Overview
+**Advanced Data Analysis — HEC Lausanne, Autumn 2026**
+
+## 1. Project Overview
 
 This project investigates the predictability of daily changes in Swiss 10-year government bond yields using econometric and machine learning methods. It examines whether domestic and international financial market indicators contain useful information for forecasting movements in Swiss sovereign bond yields.
 
-The analysis combines Swiss, German and US government bond yields with financial market indicators, including exchange rates and market volatility. Several forecasting approaches are implemented and compared, including Ordinary Least Squares (OLS), Ridge Regression, Lasso Regression and Random Forest.
+The analysis combines Swiss, German and US government bond yields with financial market indicators, including exchange rates and market volatility. Several forecasting approaches are implemented and compared, including Ordinary Least Squares (OLS), Ridge Regression, Lasso Regression, Elastic Net and Random Forest.
 
 The objective is to evaluate whether machine learning techniques improve forecasting performance relative to conventional econometric benchmarks and to assess the relevance of international financial market developments for Swiss government bond yields.
 
-# 2. Research Question
+## 2. Research Question
 
 *Can daily changes in Swiss 10-year government bond yields be predicted using domestic and international financial market indicators, and do machine learning methods outperform conventional econometric approaches?*
 
@@ -17,34 +18,35 @@ The project focuses particularly on the relationship between Swiss sovereign bon
 
 ## 3. Data
 
-The analysis uses publicly available financial and macroeconomic data from the following sources:
+The analysis uses publicly available financial data from the following sources:
 
 - **Swiss National Bank (SNB):** Swiss government bond yields.
 - **Federal Reserve Economic Data (FRED):** US and German government bond yields and financial market indicators.
+- **Other relevant data providers:** Sources and series identifiers are documented alongside the data acquisition instructions where applicable.
 
-The dataset covers the period from January 2000 to October 2026.
+The dataset covers January 2000 to October 2026.
 
 The main variables include:
 
 - Swiss government bond yields (2-year, 5-year and 10-year).
 - German government bond yields (2-year and 10-year).
 - US government bond yields (2-year and 10-year).
-- CBOE volatility index (VIX).
+- CBOE Volatility Index (VIX).
 - EUR/CHF exchange rate.
 
 The forecasting target is the next-observation change in the Swiss 10-year government bond yield.
 
-Data preparation includes date alignment, handling missing observations, construction of daily changes and standardization of predictors using the training sample.
+Data preparation includes date alignment, treatment of missing observations, construction of daily changes and standardization of predictors using the training sample.
 
-# 4. Methodology
+## 4. Methodology
 
 The project implements and compares the following forecasting models:
 
 1. **Ordinary Least Squares (OLS):** Baseline linear regression model.
 2. **Ridge Regression:** Linear regression with L2 regularization.
 3. **Lasso Regression:** Linear regression with L1 regularization and variable selection.
-4. **Random Forest:** Nonlinear ensemble learning method.
-5. **Elastic Net:** Linear regression combining L1 and L2 regularization.
+4. **Elastic Net:** Linear regression combining L1 and L2 regularization.
+5. **Random Forest:** Nonlinear ensemble learning method.
 
 Model performance is evaluated using:
 
@@ -53,9 +55,9 @@ Model performance is evaluated using:
 
 The dataset is divided into training, validation and test samples. Model estimation and selection are conducted without using information from the final test sample.
 
-Additional analyses include coefficient examination, multicollinearity diagnostics, Granger causality tests and comparisons against benchmark forecasts.
+Additional analyses include coefficient examination, multicollinearity diagnostics, Granger causality tests, robustness checks and comparisons against benchmark forecasts.
 
-# 5. Repository Structure
+## 5. Repository Structure
 
 The repository is organized to allow the different stages of the analysis to be inspected and reproduced independently.
 
@@ -99,25 +101,39 @@ swiss-bond-yield-forecasting/
     └── recording.mp4
 ```
 
-The actual contents of each directory are described below:
+The directories serve the following purposes:
 
-- `paper/`: Final research paper in PDF format.
-- `code/`: Scripts and notebooks used for data acquisition, preparation, estimation and evaluation.
-- `data/`: Raw and processed datasets, where redistribution is permitted.
+- `code/`: Python scripts used for data inspection, preparation, estimation and evaluation.
+- `data/Raw/`: Original downloaded datasets.
+- `data/processed/`: Cleaned datasets, constructed variables and training, validation and test samples.
+- `results/`: Model outputs, evaluation results and diagnostic results.
 - `figures/`: Figures generated by the analysis and used in the research paper.
+- `notebooks/`: Supplementary Jupyter notebooks, if applicable.
+- `paper.pdf`: Final research paper.
 - `presentation/`: Project presentation recording.
 
-# 6. Installation
+## 6. Installation
 
 Clone the repository:
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/swiss-bond-yield-forecasting.git
-
 cd swiss-bond-yield-forecasting
 ```
 
-Install the required Python packages:
+Create and activate a virtual environment (recommended):
+
+```bash
+python -m venv .venv
+```
+
+On Windows:
+
+```bash
+.venv\Scripts\activate
+```
+
+Install the required packages:
 
 ```bash
 pip install -r requirements.txt
@@ -125,50 +141,57 @@ pip install -r requirements.txt
 
 The project uses Python and standard scientific computing libraries, including pandas, NumPy, Matplotlib, scikit-learn and statsmodels.
 
-# 7. Reproducing the Results
+## 7. Reproducing the Results
 
-To reproduce the analysis, follow the stages in the order presented below:
+To reproduce the analysis, execute the Python scripts in the following order:
 
-1. **Data acquisition:** Run `code/01_get_data.py` to obtain the original datasets.
-2. **Data preparation:** Run `code/02_clean_data.py` to align, clean and prepare the data.
-3. **Exploratory analysis:** Execute `code/03_exploratory_analysis.ipynb`.
-4. **Model estimation:** Execute `code/04_model_estimation.ipynb`.
-5. **Model evaluation:** Execute `code/05_model_evaluation.ipynb`.
-6. **Figures and tables:** Run `code/06_figures_tables.py` to generate the visual outputs used in the paper.
+1. **Data inspection:** `code/01_data_inspection.py` — inspect the original datasets.
+2. **Data preparation:** `code/02_data_preparation.py` — prepare the individual datasets.
+3. **Data cleaning and merging:** `code/03_clean_merge.py` and `code/04_merge_datasets.py` — construct the merged dataset.
+4. **Dataset inspection:** `code/05_inspect_master_dataset.py` — validate the merged dataset.
+5. **Variable construction:** `code/06_create_variables.py` — construct the forecasting variables.
+6. **Exploratory analysis:** `code/07_exploratory_analysis.py` — examine the data and relevant relationships.
+7. **Sample construction:** `code/08_create_samples.py` — create the training, validation and test samples.
+8. **Baseline estimation:** `code/09_baseline_models.py`.
+9. **Regularized regression:** `code/10_ridge_lasso.py`.
+10. **Random Forest estimation:** `code/11_random_forest.py`.
+11. **Elastic Net estimation:** `code/12_elastic_net.py`.
+12. **Final evaluation:** `code/13_final_test_evaluation.py`.
+13. **Robustness analysis:** `code/14_robustness_check.py`.
+14. **OLS diagnostics:** `code/15_ols_diagnostics_and_plots.py`.
+15. **Additional figures:** `code/16_plot_swiss_us_yields.py`.
 
-All notebooks should be executed from top to bottom using a freshly started kernel.
+The scripts should be executed sequentially because later stages depend on datasets and outputs generated by earlier stages.
 
 File paths are defined relative to the repository to facilitate reproducibility across different environments.
 
-# 8. Computational Requirements
+**Data availability:** If the original datasets cannot be redistributed, the README and data acquisition instructions should identify the relevant sources, series and procedures required to obtain them.
+
+## 8. Computational Requirements
 
 The project is implemented in Python and relies on standard scientific computing packages.
 
 No GPU or specialized hardware is required. The analysis is designed to run using conventional CPU resources.
 
-Approximate execution time: **[Insert measured total execution time after testing the complete reproduction workflow.]**
+- Python version: [Insert version].
+- Approximate execution time: [Insert measured execution time].
+- Operating system used for reproduction: [Insert operating system].
 
-Computational environment: **[Specify the Python version and environment used for the final reproduction test.]**
+## 9. Research Paper
 
-# 9. Research Paper
-
-The complete research paper, formatted according to the SIAM article style, is available in:
-
-`paper/paper.pdf`
+The complete research paper, formatted according to the SIAM article style, is available in `paper.pdf`.
 
 The paper presents the research motivation, relevant literature, methodology, data preparation, implementation, empirical results and conclusions.
 
 ## 10. Project Presentation
 
-A recording of approximately 15 minutes presenting the research question, data, methodology, empirical findings and conclusions is available in:
+A recording of approximately 15 minutes presenting the research question, data, methodology, empirical findings and conclusions is available in the `presentation/` directory.
 
-`presentation/recording.mp4`
+If the recording is hosted externally because of file-size limitations, the corresponding link is provided here.
 
-**[Replace this section with a working external link if the recording is hosted outside GitHub.]**
+## 11. Acknowledgements and Declaration of Tools
 
-# 11. Acknowledgements and Declaration of Tools
-
-This project was developed as part of the Advanced Data Analytics course at HEC Lausanne during Autumn 2026.
+This project was developed as part of the Advanced Data Analysis course at HEC Lausanne during Autumn 2026.
 
 Generative AI tools and code assistants used during the project are declared in the appendix of the research paper, in accordance with the course requirements.
 
