@@ -173,9 +173,9 @@ The project is implemented in Python and relies on standard scientific computing
 
 No GPU or specialized hardware is required. The analysis is designed to run using conventional CPU resources.
 
-- Python version: [Insert version].
-- Approximate execution time: [Insert measured execution time].
-- Operating system used for reproduction: [Insert operating system].
+- Python version: 3.12.10.
+- Approximate execution time: The complete workflow, consisting of all 16 Python scripts from data inspection and preparation to model estimation, evaluation, robustness checks and figure generation, executes in approximately 4 minutes and 33 seconds on my local machine..
+- Operating system used for reproduction: Windows 11 (64-bit).
 
 ## 9. Research Paper
 
