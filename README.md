@@ -112,7 +112,7 @@ The directories serve the following purposes:
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/swiss-bond-yield-forecasting.git
+git clone https://github.com/EduardoVieiraBeltrao/swiss-bond-yield-forecasting.git
 cd swiss-bond-yield-forecasting
 ```
 
