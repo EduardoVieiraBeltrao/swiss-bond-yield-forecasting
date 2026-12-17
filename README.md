@@ -63,37 +63,17 @@ The repository is organized to allow the different stages of the analysis to be 
 
 ```text
 swiss-bond-yield-forecasting/
-│
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
+├── Advanced Data Analysis Presentation - Eduardo Vieira.pdf   (slides)
 ├── paper/
-│   ├── Forecasting Swiss Bond Yields.pdf
-│
-├── code/
-│   ├── 01_data_inspection.py
-│   ├── 02_data_preparation.py
-│   ├── 03_clean_merge.py
-│   ├── 04_merge_datasets.py
-│   ├── 05_inspect_master_dataset.py
-│   ├── 06_create_variables.py
-│   ├── 07_exploratory_analysis.py
-│   ├── 08_create_samples.py
-│   ├── 09_baseline_models.py
-│   ├── 10_ridge_lasso.py
-│   ├── 11_random_forest.py
-│   ├── 12_elastic_net.py
-│   ├── 13_final_test_evaluation.py
-│   ├── 14_robustness_check.py
-│   ├── 15_ols_diagnostics_and_plots.py
-│   └── 16_plot_swiss_us_yields.py
-│
+│   └── Forecasting Swiss Bond Yields Changes - The Role of International Financial Markets.pdf
+├── code/          01_data_inspection.py … 16_plot_swiss_us_yields.py
 ├── data/
-│   ├── Raw/
-│   └── processed/
-│
-├── Advanced Data Analysis Presentation.pdf
-│   
+│   ├── raw/       original downloaded Excel files
+│   └── processed/ cleaned data, samples and model results (CSV)
+└── figures/       all figures used in the paper
 ```
 
 The directories serve the following purposes:
