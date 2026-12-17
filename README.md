@@ -185,9 +185,7 @@ The paper presents the research motivation, relevant literature, methodology, da
 
 ## 10. Project Presentation
 
-A recording of approximately 15 minutes presenting the research question, data, methodology, empirical findings and conclusions is available in the `presentation/` directory.
-
-If the recording is hosted externally because of file-size limitations, the corresponding link is provided here.
+A recording of approximately 15 minutes presenting the research question, data, methodology, empirical findings and conclusions is available in the following link: https://youtu.be/YNARC2HBHQE 
 
 ## 11. Acknowledgements and Declaration of Tools
 
