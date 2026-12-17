@@ -67,7 +67,8 @@ swiss-bond-yield-forecasting/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── paper.pdf
+├── paper/
+│   ├── Forecasting Swiss Bond Yields.pdf
 │
 ├── code/
 │   ├── 01_data_inspection.py
@@ -91,14 +92,6 @@ swiss-bond-yield-forecasting/
 │   ├── Raw/
 │   └── processed/
 │
-├── results/
-│
-├── figures/
-│
-├── notebooks/
-│
-└── presentation/
-    └── recording.mp4
 ```
 
 The directories serve the following purposes:
