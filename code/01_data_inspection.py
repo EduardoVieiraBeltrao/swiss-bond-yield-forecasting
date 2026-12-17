@@ -4,8 +4,8 @@ import pandas as pd
 
 # INSPECT US DATA
 
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
 
 files = {
     "US 2-year": RAW_DIR / "US2Y.xlsx",
@@ -33,8 +33,8 @@ for name, file in files.items():
 # INSPECT GERMAN DATA
 
 # Project folders
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
 
 files = {
     "German 2-year": RAW_DIR / "DE2Y.xlsx",
@@ -60,8 +60,8 @@ for name, file in files.items():
 
 # INSPECT VIX DATA
 
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
 
 file = RAW_DIR / "VIXCLS.xlsx"
 
@@ -89,8 +89,8 @@ for sheet in excel.sheet_names:
 # INSPECT EUR/CHF DATA
 
 
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
 
 file = RAW_DIR / "EUR CHF Time Series.xlsx"
 

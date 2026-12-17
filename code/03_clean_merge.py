@@ -5,9 +5,9 @@ import pandas as pd
 # 1. DIRECTORIES
 # --------------------------------------------------
 
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
-PROCESSED_DIR = PROJECT_DIR / "Processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+PROCESSED_DIR = PROJECT_DIR / "data" / "processed"
 
 PROCESSED_DIR.mkdir(exist_ok=True)
 

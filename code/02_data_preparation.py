@@ -5,9 +5,9 @@ import pandas as pd
 # 1 - PREPARE SWISS DATA
 
 # 1. Define folders
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
-OUTPUT_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+OUTPUT_DIR = PROJECT_DIR / "data" / "processed"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -65,9 +65,9 @@ print("\nSaved to:", output_file)
 
 
 # 1. Define project folders
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
-OUTPUT_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+OUTPUT_DIR = PROJECT_DIR / "data" / "processed"
 
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -144,9 +144,9 @@ print("\nSaved to:", output_file)
 # 3 - PREPARE GERMAN DATA
 
 # Project folders
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
-OUTPUT_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+OUTPUT_DIR = PROJECT_DIR / "data" / "processed"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 
@@ -232,9 +232,9 @@ print("\nSaved to:", output_file)
 
 
 # Project folders
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
-OUTPUT_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+OUTPUT_DIR = PROJECT_DIR / "data" / "processed"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Read VIX data
@@ -286,9 +286,9 @@ print("\nSaved to:", output_file)
 # 5 - PREPARE EUR/CHF DATA
 
 # Project folders
-PROJECT_DIR = Path(__file__).resolve().parent
-RAW_DIR = PROJECT_DIR / "Raw"
-OUTPUT_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "data" / "raw"
+OUTPUT_DIR = PROJECT_DIR / "data" / "processed"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 # Read EUR/CHF workbook
@@ -348,8 +348,8 @@ print("\nSaved to:", output_file)
 # 1. Project folders
 # --------------------------------------------------
 
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 # --------------------------------------------------
 # 2. Load all cleaned datasets
@@ -498,8 +498,8 @@ import numpy as np
 # 1. LOAD MASTER DATASET
 # --------------------------------------------------
 
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 df = pd.read_csv(
     DATA_DIR / "master_dataset_raw.csv",
@@ -649,8 +649,8 @@ print("\nSaved to:", output_file)
 # 1. PATHS AND SETTINGS
 # ============================================================
 
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 INPUT_FILE = DATA_DIR / "master_dataset_model.csv"
 

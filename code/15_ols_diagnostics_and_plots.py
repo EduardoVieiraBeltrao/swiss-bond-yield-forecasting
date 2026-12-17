@@ -21,7 +21,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from pathlib import Path
 
-OUTPUT_DIR = Path("processed") / "plots"
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "figures"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 from pathlib import Path
@@ -43,10 +43,10 @@ from statsmodels.stats.stattools import jarque_bera
 # 1. PATHS AND SETTINGS
 # ============================================================
 
-BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "processed"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
 
-OUTPUT_DIR = Path("processed") / "plots"
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "figures"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 TRAIN_FILE = DATA_DIR / "train_sample.csv"
@@ -72,10 +72,10 @@ FEATURES = [
 ]
 
 # Output directory for plots
-PLOT_DIR = DATA_DIR / "plots"
+PLOT_DIR = Path(__file__).resolve().parent.parent / "figures"
 PLOT_DIR.mkdir(exist_ok=True)
 
-OUTPUT_DIR = Path("processed") / "plots"
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "figures"
 OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
 plt.rcParams.update({

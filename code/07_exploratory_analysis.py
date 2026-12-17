@@ -6,8 +6,8 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 # Paths
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 FIGURE_DIR = PROJECT_DIR / "figures"
 FIGURE_DIR.mkdir(exist_ok=True)
 
@@ -87,7 +87,7 @@ variables = [
 corr = df[variables].corr()
 
 print("\nCorrelations with d_CH_10Y_next:")
-print(corr["Y_next"].sort_values(ascending=False).round(4))
+print(corr["d_CH_10Y_next"].sort_values(ascending=False).round(4))
 
 plt.figure(figsize=(11, 8))
 plt.imshow(corr, cmap="coolwarm", vmin=-1, vmax=1)

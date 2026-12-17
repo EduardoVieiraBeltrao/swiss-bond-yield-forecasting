@@ -15,8 +15,8 @@ from sklearn.exceptions import ConvergenceWarning
 # 1. PROJECT PATHS AND SETTINGS
 # ============================================================
 
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 TRAIN_FILE = DATA_DIR / "train_sample.csv"
 VALIDATION_FILE = DATA_DIR / "validation_sample.csv"

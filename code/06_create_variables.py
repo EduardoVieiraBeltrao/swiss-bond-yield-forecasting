@@ -7,8 +7,8 @@ import numpy as np
 # 1. LOAD MASTER DATASET
 # --------------------------------------------------
 
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 df = pd.read_csv(
     DATA_DIR / "master_dataset_raw.csv",

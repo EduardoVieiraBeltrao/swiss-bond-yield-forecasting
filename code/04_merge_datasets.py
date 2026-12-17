@@ -6,8 +6,8 @@ import pandas as pd
 # 1. Project folders
 # --------------------------------------------------
 
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 # --------------------------------------------------
 # 2. Load all cleaned datasets

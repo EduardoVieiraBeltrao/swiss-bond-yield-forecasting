@@ -3,8 +3,8 @@ from pathlib import Path
 import pandas as pd
 
 # Project paths
-PROJECT_DIR = Path(__file__).resolve().parent
-DATA_DIR = PROJECT_DIR / "processed"
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = PROJECT_DIR / "data" / "processed"
 
 # Load master dataset
 file = DATA_DIR / "master_dataset_raw.csv"

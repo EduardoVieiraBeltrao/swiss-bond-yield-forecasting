@@ -26,8 +26,8 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error
 # 1. PATHS AND SETTINGS
 # ============================================================
 
-BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "processed"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
 
 TRAIN_FILE = DATA_DIR / "train_sample.csv"
 VALIDATION_FILE = DATA_DIR / "validation_sample.csv"
@@ -631,7 +631,7 @@ from statsmodels.tsa.stattools import grangercausalitytests
 
 # Load dataset using its full path
 df = pd.read_csv(
-    r"C:\Users\EduardoBeltrão\Downloads\Project ADA\Processed\master_dataset_model.csv"
+    Path(__file__).resolve().parent.parent / "data" / "processed" / "master_dataset_model.csv"
 )
 
 print("Dataset loaded successfully:", df.shape)
@@ -700,7 +700,7 @@ print(granger_table.round(4).to_string(index=False))
 
 # Save results in the Processed folder
 granger_table.to_csv(
-    r"C:\Users\EduardoBeltrão\Downloads\Project ADA\Processed\granger_causality_results.csv",
+    Path(__file__).resolve().parent.parent / "data" / "processed" / "granger_causality_results.csv",
     index=False
 )
 

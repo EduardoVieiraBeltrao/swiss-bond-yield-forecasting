@@ -22,8 +22,8 @@ from sklearn.metrics import mean_squared_error, mean_absolute_error
 # 1. PATHS AND SETTINGS
 # ============================================================
 
-BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "processed"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
 
 TRAIN_FILE = DATA_DIR / "train_sample.csv"
 VALIDATION_FILE = DATA_DIR / "validation_sample.csv"

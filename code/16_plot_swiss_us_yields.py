@@ -7,11 +7,11 @@ from pathlib import Path
 # PATHS
 # ============================================================
 
-BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "processed"
-RAW_DIR = BASE_DIR / "Raw"
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_DIR = BASE_DIR / "data" / "processed"
+RAW_DIR = BASE_DIR / "data" / "raw"
 
-OUTPUT_DIR = DATA_DIR / "plots"
+OUTPUT_DIR = Path(__file__).resolve().parent.parent / "figures"
 OUTPUT_DIR.mkdir(exist_ok=True)
 
 # ============================================================
